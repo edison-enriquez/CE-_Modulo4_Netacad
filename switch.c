@@ -14,7 +14,7 @@ int main() {
             printf("Number is three.\n");
             break;
         default:
-            printf("Number is not one, two, or three.\n");
+            printf("El numero no es uno, dos, o tres.\n");
             break;
     }
 
